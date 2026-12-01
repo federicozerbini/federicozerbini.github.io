@@ -5,17 +5,17 @@ show-avatar: false
 layout: page
 ---
 
-Since December 2023, I have a Beatriz Galindo tenure track position at the mathematical department of the UNED University (Madrid, Spain).
+Since December 2023, I have held a Beatriz Galindo tenure-track position in the Departamento de Matemáticas Fundamentales at UNED (Madrid, Spain).
 
-I am mainly interested in:
+My research interests include:
 
-* Periods and special functions arising from Riemann surfaces, such as multiple zeta values, multiple polylogarithms and higher-genus generalisations.
+* periods and special functions arising from Riemann surfaces, such as multiple zeta values, multiple polylogarithms and their higher-genus generalisations;
 
-* All kinds of modular forms.
+* modular forms;
 
-* Applications of the above objects to the computation of Feynman amplitudes, especially in superstring theory.
+* applications of these objects to the computation of scattering amplitudes, especially in superstring theory.
 
-I am currently also interested in various topics at the interface between mathematics and physics, such as mirror symmetry, topological recursion and resurgence.
+More recently, I have also become interested in topological recursion and resurgence, two exciting topics at the interface between mathematics and physics.
 
 You can reach out to me at: f.zerbini "at" mat.uned.es
 
