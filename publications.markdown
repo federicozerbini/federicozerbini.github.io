@@ -26,8 +26,8 @@ J. Phys. A: Math. Theor. 57 445202 (2024)\
 [arXiv:2406.10051 \[hep-th\]](https://arxiv.org/abs/2406.10051)
 
 **10. Elliptic hyperlogarithms**\
-*Joint with Benjamin Enriquez*\
-Canad. J. Math., published online 2025:1-36\
+*Joint with Benjamin Enriquez*\ 
+Canad. J. Math. 78 (2026), no. 3, 733–768\
 [arXiv:2307.01833 \[math.AG\]](https://arxiv.org/abs/2307.01833)
 
 **9. Analogues of hyperlogarithm functions on affine complex curves**\
