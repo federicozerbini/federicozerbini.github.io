@@ -7,15 +7,17 @@ layout: default
 
 # Upcoming
 
-**September 2026**\
-Workshop [Elliptics & beyond '26](https://swissmaprs.ch/events/elliptics-beyond-26/)\
-Les Diablerets
+
+
+# Recent Past
 
 **November 2026**\
 73rd [Kansai Multiple Zeta Seminar](https://sites.google.com/site/kmzsince2011/home)\
 Nagoya University
 
-# Recent Past
+**September 2026**\
+Workshop [Elliptics & beyond '26](https://swissmaprs.ch/events/elliptics-beyond-26/)\
+Les Diablerets
 
 **February-March 2026**\
 Programme [Amplitudes and Algebraic Geometry](https://www.esi.ac.at/events/e586/)\

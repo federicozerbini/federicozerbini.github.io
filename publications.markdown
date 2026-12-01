@@ -12,7 +12,7 @@ layout: default
 
 **13. Relating flat connections and polylogarithms on higher genus Riemann surfaces**\
 *Joint with Eric D'Hoker, Benjamin Enriquez and Oliver Schlotterer*\
-Commun. Math. Phys. 407(3), 43, 2026\
+Commun. Math. Phys. 407(3), 43 (2026)\
 [arXiv:2501.07640 \[hep-th\]](https://arxiv.org/abs/2501.07640)
 
 **12. Closed-string amplitude recursions from the Deligne associator**\
